@@ -1,0 +1,6 @@
+Demo,demoapp.bas,0,120,255,D
+Calc,calc.bas,0,180,120,C
+Clock,clock.bas,255,170,0,K
+Game,game.bas,220,80,80,G
+Monitor,monitor.bas,180,80,220,M
+Setup,setup.bas,140,140,140,S
